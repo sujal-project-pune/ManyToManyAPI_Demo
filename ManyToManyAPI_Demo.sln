@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManyToManyAPI_Demo", "ManyToManyAPI_Demo\ManyToManyAPI_Demo.csproj", "{2733BD2F-3991-46AE-B073-AA407DBDF8F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2733BD2F-3991-46AE-B073-AA407DBDF8F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2733BD2F-3991-46AE-B073-AA407DBDF8F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2733BD2F-3991-46AE-B073-AA407DBDF8F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2733BD2F-3991-46AE-B073-AA407DBDF8F0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5B073D2-4861-4ABC-A0B6-8704719F4BBD}
+	EndGlobalSection
+EndGlobal
